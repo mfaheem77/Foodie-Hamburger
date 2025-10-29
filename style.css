@@ -1,0 +1,263 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "poppins", sans-serif;
+}
+
+body {
+  background-color: #f6f0eb;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+}
+
+.all-content {
+  overflow-x: hidden;
+  height: 100vh;
+  scroll-behavior: smooth;
+}
+
+main {
+  padding: 0 24px;
+}
+
+/* Header */
+header {
+  background-color: #fff;
+  padding: 24px;
+}
+
+.header-container {
+  max-width: 1290px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin: 0 auto;
+}
+
+nav {
+  position: relative;
+  transition: right 0.2s ease-in-out;
+}
+
+ul {
+  display: flex;
+  gap: 60px;
+}
+
+ul li {
+  list-style: none;
+}
+
+ul li .nav-link {
+  color: #492118;
+  text-decoration-line: none;
+  font-size: 20px;
+  font-weight: 700;
+}
+
+/* Menu & Close Icon */
+
+.close-icon {
+  position: absolute;
+  right: 14px;
+  top: 2px;
+  font-size: 30px;
+  cursor: pointer;
+  display: none;
+}
+
+.hamburger-menu-container {
+  position: relative;
+  overflow: hidden;
+  width: 70px;
+  height: 70px;
+  display: none;
+}
+
+.hamburger-menu {
+  width: 200px;
+  height: 200px;
+  display: flex;
+  align-items: end;
+  border-radius: 50%;
+  background-color: #fff;
+  position: absolute;
+  top: -127px;
+  right: -128px;
+}
+
+.menu-icon {
+  cursor: pointer;
+  font-size: 22px;
+  position: absolute;
+  left: 38px;
+  bottom: 29px;
+}
+
+/* Hero Section */
+
+.hero-section {
+  margin-top: 115px;
+}
+
+.image-container {
+  max-width: 1290px;
+  margin: 0 auto;
+}
+
+.image-container img {
+  width: 100%;
+}
+
+.hero-info {
+  font-size: 24px;
+  color: #492118;
+  text-align: center;
+  margin-top: 24px;
+}
+
+/* Other Sections */
+
+.section {
+  padding: 80px 0;
+}
+
+.section-title {
+  font-size: 48px;
+  color: #492118;
+  font-weight: 700;
+  text-align: center;
+}
+
+.section .image-container {
+  max-width: 960px;
+  margin-top: 50px;
+}
+
+/* Footer */
+
+.go-to-top {
+  max-width: 960px;
+  text-align: right;
+  margin: 0 auto;
+}
+
+.go-to-top a {
+  font-weight: 700;
+  font-size: 32px;
+  text-decoration-line: underline;
+  color: #492118;
+  cursor: pointer;
+}
+
+.made-with-text {
+  text-align: center;
+  font-weight: 500;
+  color: #858585;
+  font-size: 24px;
+  margin-top: 60px;
+  margin-bottom: 20px;
+}
+
+/* Media Quiries */
+
+@media (max-width: 1200px) {
+  header {
+    padding: 16px 24px;
+  }
+
+  ul {
+    gap: 48px;
+  }
+  ul li .nav-link {
+    font-size: 16px;
+  }
+}
+
+@media (max-width: 960px) {
+  ul {
+    gap: 32px;
+  }
+  ul li .nav-link {
+    font-size: 12px;
+  }
+}
+
+/* Mobile Version */
+@media (max-width: 768px) {
+  header {
+    background-color: #f6f0ebb7;
+    position: sticky;
+    backdrop-filter: blur(8px);
+    top: 0;
+  }
+
+  .header-container {
+    min-height: 78px;
+  }
+
+  nav {
+    position: absolute;
+    background-color: rgba(255, 255, 255, 0.75);
+    padding: 24px;
+    top: 16px;
+    right: -200px;
+    /* display: none; */
+  }
+
+  ul {
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .hero-section {
+    margin-top: 40px;
+  }
+
+  .hero-info {
+    font-size: 10px;
+  }
+
+  .section-title {
+    font-size: 14px;
+  }
+
+  .section .image-container {
+    margin-top: 20px;
+  }
+
+  .section {
+    padding: 50px 0;
+  }
+
+  .go-to-top {
+    max-width: 500px;
+  }
+
+  .go-to-top a {
+    font-size: 16px;
+  }
+
+  .made-with-text {
+    font-size: 12px;
+    margin-top: 30px;
+  }
+
+  /* Showing Icons */
+  .close-icon,
+  .hamburger-menu-container {
+    display: block;
+  }
+
+  /* This class adding in js dynamicaly */
+  .menu-open nav {
+    /* display: block; */
+    right: 22px;
+  }
+
+  .menu-open .hamburger-menu-container {
+    display: none;
+  }
+}
